@@ -1,0 +1,22 @@
+0) Build sonar plugin
+`mvn clean package`
+
+1) Launch Sonar in Docker
+`docker run -d --name sonarqube -p 9000:9000 -p 9092:9092 sonarqube`
+
+2) copy resulted file to docker container
+`docker cp target/sonar-checkstyle-plugin-3.1-SNAPSHOT.jar 0258089f3c31:/opt/sonarqube/extensions/plugins`
+
+3) restart docker
+```
+docker stop 0258089f3c31
+docker start 0258089f3c31
+```
+
+4) recheck New Rules by http://localhost:9000/coding_rules#languages=java|repositories=checkstyle
+, activate Rules.
+
+5) try to run on some sources
+`mvn sonar:sonar`
+
+
