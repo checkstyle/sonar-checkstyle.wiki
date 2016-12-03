@@ -3,15 +3,22 @@
 
 1) Launch Sonar in Docker
 
-`docker run -d --name sonarqube -p 9000:9000 -p 9092:9092 sonarqube`
+`$ docker run -d --name sonarqube -p 9000:9000 -p 9092:9092 sonarqube`
+```
+$ docker ps
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS                                            NAMES
+0258089f3c31        sonarqube           "./bin/run.sh"      3 minutes ago       Up 3 minutes        0.0.0.0:9000->9000/tcp, 0.0.0.0:9092->9092/tcp   sonarqub
+```
 
 2) copy resulted file to docker container
-`docker cp target/sonar-checkstyle-plugin-3.1-SNAPSHOT.jar 0258089f3c31:/opt/sonarqube/extensions/plugins`
+
+`$ docker cp target/sonar-checkstyle-plugin-3.1-SNAPSHOT.jar 0258089f3c31:/opt/sonarqube/extensions/plugins`
 
 3) restart docker
+
 ```
-docker stop 0258089f3c31
-docker start 0258089f3c31
+$ docker stop 0258089f3c31
+$ docker start 0258089f3c31
 ```
 
 4) recheck New Rules by http://localhost:9000/coding_rules#languages=java|repositories=checkstyle
@@ -19,6 +26,7 @@ docker start 0258089f3c31
 ![sonar in docker](https://github.com/checkstyle/resources/raw/master/img/sonar-in-docker.PNG)
 
 5) try to run on some sources
-`mvn sonar:sonar`
+
+`$ mvn sonar:sonar`
 
 
