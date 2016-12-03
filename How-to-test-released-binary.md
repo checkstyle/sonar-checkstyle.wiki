@@ -2,6 +2,7 @@
 `mvn clean package`
 
 1) Launch Sonar in Docker
+
 `docker run -d --name sonarqube -p 9000:9000 -p 9092:9092 sonarqube`
 
 2) copy resulted file to docker container
