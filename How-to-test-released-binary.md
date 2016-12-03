@@ -21,7 +21,7 @@ $ docker stop 0258089f3c31
 $ docker start 0258089f3c31
 ```
 
-4) recheck New Rules by http://localhost:9000/coding_rules#languages=java|repositories=checkstyle
+4) recheck New Rules at [http://localhost:9000/coding_rules#languages=java|repositories=checkstyle](http://localhost:9000/coding_rules#languages=java|repositories=checkstyle)
 , activate Rules.
 ![sonar in docker](https://github.com/checkstyle/resources/raw/master/img/sonar-in-docker.PNG)
 
