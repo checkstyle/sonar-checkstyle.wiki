@@ -29,4 +29,5 @@ $ docker start 0258089f3c31
 
 `$ mvn sonar:sonar`
 
+6) Recheck results at [http://localhost:9000/dashboard/index/1](http://localhost:9000/dashboard/index/1)
 
