@@ -26,6 +26,8 @@ $ docker start 0258089f3c31
 ![sonar in docker](https://github.com/checkstyle/resources/raw/master/img/sonar-in-docker.PNG)
 Login: admin/admin
 
+In case problems, login by ssh: `docker exec -i -t sonarqube /bin/bash`
+
 5) try to run on some sources
 
 `$ mvn sonar:sonar`
