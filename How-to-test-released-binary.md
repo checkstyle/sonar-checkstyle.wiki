@@ -12,7 +12,7 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 
 2) copy resulted file to docker container
 
-`$ docker cp sonar-checkstyle-plugin/target/sonar-checkstyle-plugin-3.1-SNAPSHOT.jar 0258089f3c31:/opt/sonarqube/extensions/plugins`
+`$ docker cp sonar-checkstyle-plugin/target/sonar-checkstyle-plugin-3.1-SNAPSHOT.jar sonarqube:/opt/sonarqube/extensions/plugins`
 
 3) restart docker
 
