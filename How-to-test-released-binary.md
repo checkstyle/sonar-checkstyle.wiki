@@ -28,6 +28,9 @@ Login: admin/admin
 
 In case problems, login by ssh: `docker exec -i -t sonarqube /bin/bash`
 
+4.1)
+Activate some Checkstyle rules (all of them are not active by default)
+
 5) try to run on some sources
 
 `$ mvn sonar:sonar`
