@@ -37,3 +37,7 @@ Activate some Checkstyle rules (all of them are not active by default)
 
 6) Recheck results at [http://localhost:9000/dashboard/index/1](http://localhost:9000/dashboard/index/1)
 
+---------------------
+
+useful command for repetitive executions:
+`mvn clean package && docker cp sonar-checkstyle-plugin/target/sonar-checkstyle-plugin-3.1-SNAPSHOT.jar sonarqube:/opt/sonarqube/extensions/plugins && docker start sonarqube && docker exec -i -t sonarqube /bin/bash`
