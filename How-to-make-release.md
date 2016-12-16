@@ -30,3 +30,13 @@ Our google group is: https://groups.google.com/forum/#!forum/sonarqube
 You can directly send an email to the group by using the following email: sonarqube@googlegroups.com
 
 Example: https://groups.google.com/forum/#!topic/sonarqube/l9sCzhjOxr8
+
+* Announcements
+
+- Send email announcement to the Checkstyle [[https://groups.google.com/forum/#!forum/checkstyle-announce][Announce]] mailing list.
+
+- Submit SourceForge [[https://sourceforge.net/p/checkstyle/news/][news]].
+
+- put news in twitter: [[https://twitter.com/checkstyle_java][@checkstyle_java]], or from any other account with tag [[https://twitter.com/search?q=%23checkstyle&src=typd][#checkstyle]] .
+
+- put news to [[https://plus.google.com/108692338295483568100][Google+ checkstyle account]] 
