@@ -12,7 +12,7 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 
 2) copy resulted file to docker container
 
-`$ docker cp sonar-checkstyle-plugin/target/sonar-checkstyle-plugin-3.1-SNAPSHOT.jar sonarqube:/opt/sonarqube/extensions/plugins`
+`$ docker cp checkstyle-sonar-plugin/target/checkstyle-sonar-plugin-3.1-SNAPSHOT.jar sonarqube:/opt/sonarqube/extensions/plugins`
 
 3) restart docker
 
@@ -40,4 +40,4 @@ Activate some Checkstyle rules (all of them are not active by default)
 ---------------------
 
 useful command for repetitive executions:
-`mvn clean package && docker cp sonar-checkstyle-plugin/target/sonar-checkstyle-plugin-3.1-SNAPSHOT.jar sonarqube:/opt/sonarqube/extensions/plugins && docker start sonarqube && docker exec -i -t sonarqube /bin/bash`
+`mvn clean package && docker cp checkstyle-sonar-plugin/target/checkstyle-sonar-plugin-3.1-SNAPSHOT.jar sonarqube:/opt/sonarqube/extensions/plugins && docker start sonarqube && docker exec -i -t sonarqube /bin/bash`
