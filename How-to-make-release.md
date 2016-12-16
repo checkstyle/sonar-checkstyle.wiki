@@ -31,7 +31,8 @@ You can directly send an email to the group by using the following email: sonarq
 
 Example: https://groups.google.com/forum/#!topic/sonarqube/l9sCzhjOxr8
 
-* Announcements
+
+Announcements
 
 - Send email announcement to the Checkstyle [[https://groups.google.com/forum/#!forum/checkstyle-announce][Announce]] mailing list.
 
