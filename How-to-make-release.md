@@ -38,6 +38,6 @@ Announcements
 
 - Submit SourceForge https://sourceforge.net/p/checkstyle/news/.
 
-- put news in twitter: [https://twitter.com/checkstyle_java .
+- put news in twitter: https://twitter.com/checkstyle_java .
 
 - put news to https://plus.google.com/108692338295483568100 
