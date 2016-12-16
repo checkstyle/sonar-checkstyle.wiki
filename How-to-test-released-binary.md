@@ -23,7 +23,7 @@ $ docker start sonarqube
 
 4) recheck New Rules at [http://localhost:9000/coding_rules#languages=java|repositories=checkstyle](http://localhost:9000/coding_rules#languages=java|repositories=checkstyle)
 , activate Rules.
-![sonar in docker](https://github.com/checkstyle/resources/raw/master/img/sonar-in-docker.PNG)
+![sonar in docker](https://github.com/checkstyle/resources/raw/master/img/sonar-wiki/sonar-in-docker.PNG)
 Login: admin/admin
 
 In case problems, login by ssh: `docker exec -i -t sonarqube /bin/bash`
