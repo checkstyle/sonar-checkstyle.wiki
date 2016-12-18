@@ -3,7 +3,9 @@
 
 1) Launch Sonar in Docker
 
-`$ docker run -d --name sonarqube -p 9000:9000 -p 9092:9092 sonarqube`
+Latest: `$ docker run -d --name sonarqube -p 9000:9000 -p 9092:9092 sonarqube`
+
+Min dep: `$ docker run -d --name sonarqube-4.5.4 -p 9000:9000 -p 9092:9092 sonarqube:4.5.4`
 ```
 $ docker ps
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS                                            NAMES
