@@ -5,7 +5,7 @@ https://github.com/checkstyle/sonar-checkstyle/wiki/How-to-test-released-binary
 `mvn release:preprare`
 
 3) update release notes 
-`git log --pretty=oneline --abbrev-commit`
+`git log --pretty=oneline --abbrev-commit $(git rev-list --tags --max-count=1)..HEAD | grep -vE "minor|doc|config|maven-release-plugin" | sed 's/^....... //' `
 
 4) make a released binary JAR
 ```
