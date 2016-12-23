@@ -16,6 +16,9 @@ mvn clean package
 5) upload binary file and release notes to github.
 Example: https://github.com/checkstyle/sonar-checkstyle/releases/tag/3.1
 
+5.1) close milestone, one new is required. 
+https://github.com/checkstyle/sonar-checkstyle/milestones
+
 6) send Request For Feedback (RFF) to Sonarqube (SQ)
 
 Request For Feedback (RFF) period on the mailing list.
