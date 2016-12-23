@@ -9,7 +9,7 @@ https://github.com/checkstyle/sonar-checkstyle/wiki/How-to-test-released-binary
 
 4) make a released binary JAR
 ```
-git checkout 3.1
+git checkout $(git rev-list --tags --max-count=1)
 mvn clean package
 ```
 
