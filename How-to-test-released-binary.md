@@ -43,3 +43,15 @@ Activate some Checkstyle rules (all of them are not active by default)
 
 useful command for repetitive executions:
 `mvn clean package && docker cp checkstyle-sonar-plugin/target/checkstyle-sonar-plugin-3.1-SNAPSHOT.jar sonarqube:/opt/sonarqube/extensions/plugins && docker start sonarqube && docker exec -i -t sonarqube /bin/bash`
+
+Remove old jar from container:
+```
+docker start sonarqube
+docker exec sonarqube rm -rf /opt/sonarqube/extensions/plugins/checkstyle-sonar-plugin-3.2-SNAPSHOT.jar
+```
+
+get logs from not running contianer:
+```
+docker cp sonarqube:/opt/sonarqube/logs/sonar.log .
+less sonar.log 
+```
