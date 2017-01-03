@@ -25,7 +25,9 @@ https://github.com/checkstyle/sonar-checkstyle/releases
 5.1) close milestone, one new is required. 
 https://github.com/checkstyle/sonar-checkstyle/milestones
 
-6) send Request For Feedback (RFF) to Sonarqube (SQ)
+6.1) Recheck that previous RFF is marked as closed.
+
+6.2) send Request For Feedback (RFF) to Sonarqube (SQ)
 
 Request For Feedback (RFF) period on the mailing list of Sonar.
 Provide the following information:
@@ -34,7 +36,7 @@ Provide the following information:
  -   SQ versions compatibility
  -   Changelog URL
  -   download URL
- -   Feedback period is 2 weeks.
+ -   The feedback period is open during 2 weeks, until Sunday January 15.
 
 At the end of the RFF, notify a SonarQube(SQ) member through the same google group thread that binary is ok to put to Software Update Center. 
 
