@@ -27,15 +27,18 @@ https://github.com/checkstyle/sonar-checkstyle/milestones
 
 6) send Request For Feedback (RFF) to Sonarqube (SQ)
 
-Request For Feedback (RFF) period on the mailing list.
-At the end of the RFF, notify a SonarQube(SQ) member through the google group thread, and provide the following information:
+Request For Feedback (RFF) period on the mailing list of Sonar.
+Provide the following information:
 
  -   short description of the version
  -   SQ versions compatibility
  -   Changelog URL
  -   download URL
+ -   Feedback period is 2 weeks.
 
-Our google group is: https://groups.google.com/forum/#!forum/sonarqube
+At the end of the RFF, notify a SonarQube(SQ) member through the same google group thread that binary is ok to put to Software Update Center. 
+
+Sonar google group is: https://groups.google.com/forum/#!forum/sonarqube
 You can directly send an email to the group by using the following email: sonarqube@googlegroups.com
 
 Example: https://groups.google.com/forum/#!topic/sonarqube/l9sCzhjOxr8
