@@ -26,6 +26,7 @@ https://github.com/checkstyle/sonar-checkstyle/releases
 https://github.com/checkstyle/sonar-checkstyle/milestones
 
 6.1) Recheck that previous RFF is marked as closed.
+If not closed, close RFF, announce new release (http://docs.sonarqube.org/display/DEV/Deploying+to+Update+Center#DeployingtoUpdateCenter-Announcingnewreleases) that should be published in the Sonar Software Update Center.
 
 6.2) send Request For Feedback (RFF) to Sonarqube (SQ)
 
@@ -38,7 +39,7 @@ Provide the following information:
  -   download URL
  -   The feedback period is open during 2 weeks, until Sunday January 15.
 
-At the end of the RFF, notify a SonarQube(SQ) member through the same google group thread that binary is ok to put to Software Update Center. 
+At the end of the RFF, notify a SonarQube(SQ) member through the same google group thread that binary is ok to put to Sonar Software Update Center. 
 
 Sonar google group is: https://groups.google.com/forum/#!forum/sonarqube
 You can directly send an email to the group by using the following email: sonarqube@googlegroups.com
