@@ -50,7 +50,8 @@ Example: https://groups.google.com/forum/#!topic/sonarqube/l9sCzhjOxr8
 6.3) Make an notification in 2 weeks to make post release
 
 Release to Sonar should be done through mail-list, example - https://groups.google.com/forum/#!topic/sonarqube/JZdJcYwH1BM
-Format - https://docs.sonarqube.org/display/DEV/Deploying+to+Update+Center#DeployingtoUpdateCenter-Announcingnewreleases
+
+Format of post - https://docs.sonarqube.org/display/DEV/Deploying+to+Update+Center#DeployingtoUpdateCenter-Announcingnewreleases
 
 
 7) Announcements
