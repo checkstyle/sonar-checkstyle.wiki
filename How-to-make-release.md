@@ -47,7 +47,13 @@ You can directly send an email to the group by using the following email: sonarq
 Example: https://groups.google.com/forum/#!topic/sonarqube/l9sCzhjOxr8
 
 
-Announcements
+6.3) Make an notification in 2 weeks to make post release
+
+Release to Sonar should be done through mail-list, example - https://groups.google.com/forum/#!topic/sonarqube/JZdJcYwH1BM
+Format - https://docs.sonarqube.org/display/DEV/Deploying+to+Update+Center#DeployingtoUpdateCenter-Announcingnewreleases
+
+
+7) Announcements
 
 - Send email announcement to the Checkstyle https://groups.google.com/forum/#!forum/checkstyle-announce mailing list.
 
@@ -56,3 +62,4 @@ Announcements
 - put news in twitter: https://twitter.com/checkstyle_java .
 
 - put news to https://plus.google.com/108692338295483568100 
+
