@@ -1,6 +1,8 @@
 1) Test it first !
 https://github.com/checkstyle/sonar-checkstyle/wiki/How-to-test-released-binary
 
+1.1) Recheck that there are no Bugs and Vulnerabilities at [[https://sonarqube.com/dashboard/index/com.github.checkstyle:checkstyle-sonar-plugin-parent]] , It mandatory gate level to pass plugin to Sonar Update Center.
+
 2) generate release notes 
 ```
 git log --pretty=oneline --abbrev-commit $(git rev-list --tags --max-count=1)..HEAD \
