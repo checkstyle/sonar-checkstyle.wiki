@@ -19,8 +19,7 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 3) restart docker
 
 ```
-$ docker stop sonarqube
-$ docker start sonarqube
+$ docker stop sonarqube && sleep 5 && docker start sonarqube
 ```
 
 4) recheck New Rules at [http://localhost:9000/coding_rules#languages=java|repositories=checkstyle](http://localhost:9000/coding_rules#languages=java|repositories=checkstyle)
