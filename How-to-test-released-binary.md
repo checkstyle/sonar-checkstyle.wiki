@@ -51,6 +51,6 @@ docker exec sonarqube rm -rf /opt/sonarqube/extensions/plugins/checkstyle-sonar-
 
 get logs from not running contianer:
 ```
-docker cp sonarqube:/opt/sonarqube/logs/sonar.log .
-less sonar.log 
+docker cp sonarqube:/opt/sonarqube/logs/sonar.log /tmp && less /tmp/sonar.log 
+docker cp sonarqube:/opt/sonarqube/logs/web.log /tmp && less /tmp/web.log
 ```
