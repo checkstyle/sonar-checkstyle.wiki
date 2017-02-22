@@ -1,3 +1,5 @@
+*Requirements*: 64 bit OS. 32 bit will end instantly with no error to be found.
+
 0) Build sonar plugin
 `mvn clean package`
 
@@ -54,3 +56,8 @@ get logs from not running contianer:
 docker cp sonarqube:/opt/sonarqube/logs/sonar.log /tmp && less /tmp/sonar.log 
 docker cp sonarqube:/opt/sonarqube/logs/web.log /tmp && less /tmp/web.log
 ```
+
+view docker log:
+````
+journalctl -u docker.service
+````
