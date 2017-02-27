@@ -64,5 +64,5 @@ Format of post - https://docs.sonarqube.org/display/DEV/Deploying+to+Update+Cent
 
 - put news in twitter: https://twitter.com/checkstyle_java .
 
-- put news to https://plus.google.com/108692338295483568100 
+- put news to https://plus.google.com/+CheckstyleJava 
 
