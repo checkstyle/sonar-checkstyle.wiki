@@ -48,6 +48,7 @@ You can directly send an email to the group by using the following email: sonarq
 
 Example: https://groups.google.com/forum/#!topic/sonarqube/l9sCzhjOxr8
 
+ATTENTION: make a copy of "short description of the version" from github tag webpage, it will keep links to github issues.
 
 6.3) Make an notification in 2 weeks to make post release
 
