@@ -27,10 +27,7 @@ https://github.com/checkstyle/sonar-checkstyle/releases
 5.1) close milestone, one new is required. 
 https://github.com/checkstyle/sonar-checkstyle/milestones
 
-6.1) Recheck that previous RFF is marked as closed.
-If not closed, close RFF, announce new release (http://docs.sonarqube.org/display/DEV/Deploying+to+Update+Center#DeployingtoUpdateCenter-Announcingnewreleases) that should be published in the Sonar Software Update Center.
-
-6.2) send Request For Feedback (RFF) to Sonarqube (SQ)
+6.1) send Request For Feedback (RFF) to Sonarqube (SQ)
 
 Request For Feedback (RFF) period on the mailing list of Sonar.
 Provide the following information:
@@ -50,11 +47,16 @@ Example: https://groups.google.com/forum/#!topic/sonarqube/l9sCzhjOxr8
 
 ATTENTION: make a copy of "short description of the version" from github tag webpage, it will keep links to github issues.
 
-6.3) Make an notification in 2 weeks to make post release
+6.2) Make an notification in 2 weeks to make post release
 
 Release to Sonar should be done through mail-list, example - https://groups.google.com/forum/#!topic/sonarqube/JZdJcYwH1BM
 
 Format of post - https://docs.sonarqube.org/display/DEV/Deploying+to+Update+Center#DeployingtoUpdateCenter-Announcingnewreleases
+
+In two weeks:
+close RFF with coment, announce new release (http://docs.sonarqube.org/display/DEV/Deploying+to+Update+Center#DeployingtoUpdateCenter-Announcingnewreleases) that should be published in the Sonar Software Update Center.
+
+RFF should be closed with comment "2 weeks are passed.No complains or problems were reported. NEW RELEASE - .......link......"
 
 
 7) Announcements
