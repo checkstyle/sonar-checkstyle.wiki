@@ -14,7 +14,14 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 0258089f3c31        sonarqube           "./bin/run.sh"      3 minutes ago       Up 3 minutes        0.0.0.0:9000->9000/tcp, 0.0.0.0:9092->9092/tcp   sonarqub
 ```
 
-2) build and copy resulted file to docker container
+1.1)  Log into [http://localhost:9000/updatecenter/available]|(http://localhost:9000/updatecenter/available) and install checkstyle . Do restart.
+
+1.2) After restart create new profile , make is default, activate all checks that are changed in new checkstyle release.
+
+1.3) do validation of code by `mvn sonar:sonar`.
+It is better to have some violations from activated rules.
+
+2) build upgraded to new checkstyle plugin and copy resulted file to docker container
 
 ```
 $ mvn clean package
