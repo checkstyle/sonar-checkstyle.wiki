@@ -14,9 +14,13 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 0258089f3c31        sonarqube           "./bin/run.sh"      3 minutes ago       Up 3 minutes        0.0.0.0:9000->9000/tcp, 0.0.0.0:9092->9092/tcp   sonarqub
 ```
 
-2) copy resulted file to docker container
+2) build and copy resulted file to docker container
 
-`$ docker cp checkstyle-sonar-plugin/target/checkstyle-sonar-plugin-3.1-SNAPSHOT.jar sonarqube:/opt/sonarqube/extensions/plugins`
+```
+$ mvn clean package
+......
+$ docker cp checkstyle-sonar-plugin/target/checkstyle-sonar-plugin-3.1-SNAPSHOT.jar sonarqube:/opt/sonarqube/extensions/plugins
+```
 
 3) restart docker
 
