@@ -43,7 +43,7 @@ At the end of the RFF, notify a SonarQube(SQ) member through the same google gro
 Sonar google group is: https://groups.google.com/forum/#!forum/sonarqube
 You can directly send an email to the group by using the following email: sonarqube@googlegroups.com
 
-Example: https://groups.google.com/forum/#!topic/sonarqube/l9sCzhjOxr8
+Example: https://groups.google.com/forum/#!topic/sonarqube/IsSscLHHcog
 
 ATTENTION: make a copy of "short description of the version" from github tag webpage, it will keep links to github issues.
 
