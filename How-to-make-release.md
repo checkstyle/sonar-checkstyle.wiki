@@ -57,7 +57,11 @@ Format of post - https://docs.sonarqube.org/display/DEV/Deploying+to+Update+Cent
 In two weeks:
 close RFF with coment, announce new release (http://docs.sonarqube.org/display/DEV/Deploying+to+Update+Center#DeployingtoUpdateCenter-Announcingnewreleases) that should be published in the Sonar Software Update Center.
 
-RFF should be closed with comment "2 weeks are passed.No complains or problems were reported. NEW RELEASE - .......link......"
+RFF should be closed with comment:
+```
+2 weeks are passed. No complains or problems were reported.
+NEW RELEASE - .......link......
+```
 
 
 7) Announcements
