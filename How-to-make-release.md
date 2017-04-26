@@ -49,7 +49,8 @@ ATTENTION: make a copy of "short description of the version" from github tag web
 
 6.2) Make an notification in 2 weeks to make post release
 
-Release to Sonar should be done through mail-list, example - https://groups.google.com/forum/#!topic/sonarqube/JZdJcYwH1BM
+Release to Sonar should be done through mail-list, example - 
+https://groups.google.com/forum/#!topic/sonarqube/cETP7Il-0iU
 
 Format of post - https://docs.sonarqube.org/display/DEV/Deploying+to+Update+Center#DeployingtoUpdateCenter-Announcingnewreleases
 
