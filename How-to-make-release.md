@@ -3,7 +3,7 @@ https://github.com/checkstyle/sonar-checkstyle/wiki/How-to-test-released-binary
 
 1.1) push all to remote and wait for CI to be green.
 
-1.2) Recheck that there are no Bugs and Vulnerabilities at [[https://sonarqube.com/dashboard/index/com.github.checkstyle:checkstyle-sonar-plugin-parent]] , It mandatory gate level to pass plugin to Sonar Update Center.
+1.2) Recheck that there are no Bugs and Vulnerabilities at [[https://sonarcloud.io/dashboard?id=com.github.checkstyle%3Acheckstyle-sonar-plugin-parent]] , It mandatory gate level to pass plugin to Sonar Update Center.
 
 2) generate release notes 
 ```
