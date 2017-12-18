@@ -26,7 +26,8 @@ It is better to have some violations from activated rules.
 ```
 $ mvn clean package
 ......
-$ docker cp checkstyle-sonar-plugin/target/checkstyle-sonar-plugin-3.1-SNAPSHOT.jar sonarqube:/opt/sonarqube/extensions/plugins
+$ docker exec sonarqube rm -rf /opt/sonarqube/extensions/plugins/checkstyle-sonar-plugin-3.7.jar
+$ docker cp checkstyle-sonar-plugin/target/checkstyle-sonar-plugin-3.8-SNAPSHOT.jar sonarqube:/opt/sonarqube/extensions/plugins
 ```
 
 3) restart docker
