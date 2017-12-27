@@ -26,8 +26,8 @@ It is better to have some violations from activated rules.
 ```
 $ mvn clean package
 ......
-$ docker exec sonarqube rm -rf /opt/sonarqube/extensions/plugins/checkstyle-sonar-plugin-3.7.jar
-$ docker cp checkstyle-sonar-plugin/target/checkstyle-sonar-plugin-3.8-SNAPSHOT.jar sonarqube:/opt/sonarqube/extensions/plugins
+$ docker exec sonarqube rm -rf /opt/sonarqube/extensions/plugins/checkstyle-sonar-plugin-4.0.jar
+$ docker cp checkstyle-sonar-plugin/target/checkstyle-sonar-plugin-4.1-SNAPSHOT.jar sonarqube:/opt/sonarqube/extensions/plugins
 ```
 
 3) restart docker
@@ -55,12 +55,12 @@ Activate some Checkstyle rules (all of them are not active by default)
 ---------------------
 
 useful command for repetitive executions:
-`mvn clean package && docker cp checkstyle-sonar-plugin/target/checkstyle-sonar-plugin-3.1-SNAPSHOT.jar sonarqube:/opt/sonarqube/extensions/plugins && docker start sonarqube && docker exec -i -t sonarqube /bin/bash`
+`mvn clean package && docker cp checkstyle-sonar-plugin/target/checkstyle-sonar-plugin-4.1-SNAPSHOT.jar sonarqube:/opt/sonarqube/extensions/plugins && docker stop sonarqube && sleep 5 && docker start sonarqube`
 
 Remove old jar from container:
 ```
 docker start sonarqube
-docker exec sonarqube rm -rf /opt/sonarqube/extensions/plugins/checkstyle-sonar-plugin-3.2-SNAPSHOT.jar
+docker exec sonarqube rm -rf /opt/sonarqube/extensions/plugins/checkstyle-sonar-plugin-4.2-SNAPSHOT.jar
 ```
 
 get logs from not running contianer:
