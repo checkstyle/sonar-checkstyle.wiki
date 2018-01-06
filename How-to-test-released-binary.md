@@ -8,7 +8,7 @@
 if already run sonar in docker:
 `docker start sonarqube`
 
-if no sonarqube container:
+if no sonarqube container(USE THIS):
 Latest: `$ docker run -d --name sonarqube -p 9000:9000 -p 9092:9092 sonarqube`
 
 Min dep: `$ docker run -d --name sonarqube-5.6.4 -p 9000:9000 -p 9092:9092 sonarqube:5.6.4`
