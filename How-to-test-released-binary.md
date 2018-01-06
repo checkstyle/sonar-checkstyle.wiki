@@ -30,7 +30,7 @@ It is better to have some violations from activated rules.
 ```
 $ mvn clean package
 ......
-$ docker exec sonarqube rm -rf /opt/sonarqube/extensions/plugins/checkstyle-sonar-plugin-4.0.jar
+$ docker exec sonarqube rm -rf /opt/sonarqube/extensions/plugins/$(docker exec sonarqube ls /opt/sonarqube/extensions/plugins/ | grep checkstyle)
 $ docker cp $(find . -name *SNAPSHOT.jar) sonarqube:/opt/sonarqube/extensions/plugins
 ```
 
