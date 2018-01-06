@@ -27,12 +27,12 @@ It is better to have some violations from activated rules.
 
 2) build upgraded to new checkstyle plugin and copy resulted file to docker container
 
-```
-$ mvn clean package
-......
-$ docker exec sonarqube rm -rf /opt/sonarqube/extensions/plugins/$(docker exec sonarqube ls /opt/sonarqube/extensions/plugins/ | grep checkstyle)
-$ docker cp $(find . -name *SNAPSHOT.jar) sonarqube:/opt/sonarqube/extensions/plugins
-```
+`mvn clean package`
+
+`docker exec sonarqube rm -rf /opt/sonarqube/extensions/plugins/$(docker exec sonarqube ls /opt/sonarqube/extensions/plugins/ | grep checkstyle)`
+
+`docker cp $(find . -name *SNAPSHOT.jar) sonarqube:/opt/sonarqube/extensions/plugins`
+
 
 3) restart docker
 
