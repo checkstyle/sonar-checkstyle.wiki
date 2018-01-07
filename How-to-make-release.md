@@ -21,6 +21,7 @@ mvn release:prepare release:clean -B
 git checkout $(git rev-list --tags --max-count=1)
 mvn clean package
 git checkout master
+
 ```
 
 5) upload binary file and release notes to github.
