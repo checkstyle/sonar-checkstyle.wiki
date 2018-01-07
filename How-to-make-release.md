@@ -30,7 +30,18 @@ https://github.com/checkstyle/sonar-checkstyle/releases
 5.1) close milestone, one new is required. 
 https://github.com/checkstyle/sonar-checkstyle/milestones
 
-6.1) send Request For Feedback (RFF) to Sonarqube (SQ)
+6) Announcements
+
+- Send email announcement to the Checkstyle https://groups.google.com/forum/#!forum/checkstyle-announce mailing list.
+
+- Submit SourceForge https://sourceforge.net/p/checkstyle/news/.
+
+- put news in twitter: https://twitter.com/checkstyle_java .
+
+- put news to https://plus.google.com/+CheckstyleJava 
+
+
+7.1) send Request For Feedback (RFF) to Sonarqube (SQ)
 
 Request For Feedback (RFF) period on the mailing list of Sonar.
 Provide the following information:
@@ -50,7 +61,7 @@ Example: https://groups.google.com/forum/#!topic/sonarqube/IsSscLHHcog
 
 ATTENTION: make a copy of "short description of the version" from github tag webpage, it will keep links to github issues.
 
-6.2) Make an notification in 2 weeks to make post release
+8.2) Make an notification in 2 weeks to make post release
 
 Release to Sonar should be done through mail-list, example - 
 https://groups.google.com/forum/#!topic/sonarqube/cETP7Il-0iU
@@ -66,14 +77,4 @@ RFF should be closed with comment:
 NEW RELEASE - .......link......
 ```
 
-
-7) Announcements
-
-- Send email announcement to the Checkstyle https://groups.google.com/forum/#!forum/checkstyle-announce mailing list.
-
-- Submit SourceForge https://sourceforge.net/p/checkstyle/news/.
-
-- put news in twitter: https://twitter.com/checkstyle_java .
-
-- put news to https://plus.google.com/+CheckstyleJava 
 
