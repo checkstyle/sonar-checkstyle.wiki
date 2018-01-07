@@ -13,7 +13,7 @@ git log --pretty=oneline --abbrev-commit $(git rev-list --tags --max-count=1)..H
 
 3) do version bump
 ```
-mvn release:prepare release:clean
+mvn release:prepare release:clean -B
 ```
 
 4) make a released binary JAR
