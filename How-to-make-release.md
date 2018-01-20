@@ -64,7 +64,7 @@ ATTENTION: make a copy of "short description of the version" from github tag web
 8.2) Make an notification in 2 weeks to make post release
 
 Release to Sonar should be done through mail-list, example - 
-https://groups.google.com/forum/#!topic/sonarqube/cETP7Il-0iU
+https://groups.google.com/forum/#!topic/sonarqube/O2Ao3YUAd18
 
 Format of post - https://docs.sonarqube.org/display/DEV/Deploying+to+Update+Center#DeployingtoUpdateCenter-Announcingnewreleases
 
