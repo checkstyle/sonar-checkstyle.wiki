@@ -6,11 +6,11 @@ if already run sonar in docker:
 `docker start sonarqube`
 
 if no sonarqube container(USE THIS):
-Latest: `$ docker run -d --name sonarqube -p 9000:9000 -p 9092:9092 sonarqube`
+Latest: `docker run -d --name sonarqube -p 9000:9000 -p 9092:9092 sonarqube`
 
-Min dep: `$ docker run -d --name sonarqube-5.6.4 -p 9000:9000 -p 9092:9092 sonarqube:5.6.4`
+Min dep: `docker run -d --name sonarqube-5.6.4 -p 9000:9000 -p 9092:9092 sonarqube:5.6.4`
 ```
-$ docker ps
+docker ps
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS                                            NAMES
 0258089f3c31        sonarqube           "./bin/run.sh"      3 minutes ago       Up 3 minutes        0.0.0.0:9000->9000/tcp, 0.0.0.0:9092->9092/tcp   sonarqub
 ```
@@ -34,7 +34,7 @@ It is better to have some violations from activated rules.
 3) restart docker
 
 ```
-$ docker stop sonarqube && sleep 5 && docker start sonarqube
+docker stop sonarqube && sleep 5 && docker start sonarqube
 ```
 
 4) recheck New Rules at [http://localhost:9000/coding_rules#languages=java|repositories=checkstyle](http://localhost:9000/coding_rules#languages=java|repositories=checkstyle)
@@ -49,7 +49,7 @@ Activate some Checkstyle rules (all of them are not active by default)
 
 5) try to run on some sources
 
-`$ mvn sonar:sonar`
+`mvn sonar:sonar`
 
 6) Recheck results at [http://localhost:9000/dashboard/index/1](http://localhost:9000/dashboard/index/1)
 
