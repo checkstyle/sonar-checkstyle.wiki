@@ -1,8 +1,5 @@
 *Requirements*: 64 bit OS. 32 bit will end instantly with no error to be found.
 
-0) Build sonar plugin
-`mvn clean package`
-
 1) Launch Sonar in Docker
 
 if already run sonar in docker:
