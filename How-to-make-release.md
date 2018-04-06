@@ -11,6 +11,8 @@ git log --pretty=oneline --abbrev-commit $(git rev-list --tags --max-count=1)..H
    | grep -vE "minor|doc|config|maven-release-plugin" | sed 's/^....... //'
 ```
 
+2.2) update README file for new version
+
 3) do version bump
 ```
 mvn release:prepare release:clean -B
