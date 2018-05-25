@@ -47,7 +47,6 @@ https://github.com/checkstyle/sonar-checkstyle/milestones
 
 Request For Feedback (RFF) period on the mailing list of Sonar.
 Provide the following information:
-
  -   short description of the version
  -   SQ versions compatibility
  -   Changelog URL
@@ -55,19 +54,19 @@ Provide the following information:
  -   The feedback period is open during 2 weeks, until Sunday January 15.
 
 At the end of the RFF, notify a SonarQube(SQ) member through the same google group thread that binary is ok to put to Sonar Software Update Center. 
-
 Sonar google group is: https://groups.google.com/forum/#!forum/sonarqube
 You can directly send an email to the group by using the following email: sonarqube@googlegroups.com
-
-Example: https://groups.google.com/forum/#!topic/sonarqube/IsSscLHHcog
-
 ATTENTION: make a copy of "short description of the version" from github tag webpage, it will keep links to github issues.
+
+!!Example!!: https://groups.google.com/forum/#!topic/sonarqube/IsSscLHHcog
+
 
 8.2) Make an notification in 2 weeks to make release post
 
 8.3) after 2 weeks 
-Release to Sonar should be done through mail-list, example - 
-https://groups.google.com/forum/#!topic/sonarqube/nhR4i3h8bpY
+Release to Sonar should be done through mail-list
+
+!!!Example!!! - https://groups.google.com/forum/#!topic/sonarqube/nhR4i3h8bpY
 
 Format of post and more details - https://docs.sonarqube.org/display/DEV/Deploying+to+the+Marketplace
 
@@ -77,6 +76,7 @@ Format of post and more details - https://docs.sonarqube.org/display/DEV/Deployi
 NEW RELEASE - .......link......
 ```
 
+!!!Example!!!: https://groups.google.com/forum/#!topic/sonarqube/IsSscLHHcog
 
 
 
