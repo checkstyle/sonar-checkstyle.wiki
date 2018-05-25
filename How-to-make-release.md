@@ -63,20 +63,20 @@ Example: https://groups.google.com/forum/#!topic/sonarqube/IsSscLHHcog
 
 ATTENTION: make a copy of "short description of the version" from github tag webpage, it will keep links to github issues.
 
-8.2) Make an notification in 2 weeks to make post release
+8.2) Make an notification in 2 weeks to make release post
 
+8.3) after 2 weeks 
 Release to Sonar should be done through mail-list, example - 
-https://groups.google.com/forum/#!topic/sonarqube/O2Ao3YUAd18
+https://groups.google.com/forum/#!topic/sonarqube/nhR4i3h8bpY
 
-Format of post - https://docs.sonarqube.org/display/DEV/Deploying+to+Update+Center#DeployingtoUpdateCenter-Announcingnewreleases
+Format of post and more details - https://docs.sonarqube.org/display/DEV/Deploying+to+the+Marketplace
 
-In two weeks:
-close RFF with coment, announce new release (http://docs.sonarqube.org/display/DEV/Deploying+to+Update+Center#DeployingtoUpdateCenter-Announcingnewreleases) that should be published in the Sonar Software Update Center.
-
-RFF should be closed with comment:
+8.4) As `[NEW RELEASE]` is posted - close RFF with comment
 ```
 2 weeks are passed. No complains or problems were reported.
 NEW RELEASE - .......link......
 ```
+
+
 
 
