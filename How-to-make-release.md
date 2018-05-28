@@ -9,7 +9,7 @@ https://github.com/checkstyle/sonar-checkstyle/wiki/How-to-test-released-binary
 
 1.1) push all to remote and wait for CI to be green.
 
-Version update require update in pom.xml .
+Checkstyle version update require update in root pom.xml only.
 Do not forget update README.md with new version in table.
 
 1.2) Recheck that there are no Bugs and Vulnerabilities at [[https://sonarcloud.io/dashboard?id=com.github.checkstyle%3Acheckstyle-sonar-plugin-parent]] , It mandatory gate level to pass plugin to Sonar Update Center.
