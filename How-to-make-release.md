@@ -1,3 +1,9 @@
+0) Update version in case main project released bug fixes only
+```
+mvn versions:set -DnewVersion=4.10.1-SNAPSHOT && mvn versions:commit
+git add pom.xml && git commit -m "config: update to 4.10.1-SNAPSHOT" && git push
+```
+
 1) Test it first !
 https://github.com/checkstyle/sonar-checkstyle/wiki/How-to-test-released-binary
 
