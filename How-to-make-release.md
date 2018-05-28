@@ -37,7 +37,7 @@ git checkout master
 
 ```
 
-5) upload binary file and release notes to github.
+5) upload binary file and UPDATE release notes at github page - 
 https://github.com/checkstyle/sonar-checkstyle/releases
 
 5.1) close milestone, one new is required. 
