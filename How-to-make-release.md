@@ -8,6 +8,8 @@ git add pom.xml && git commit -m "config: update to 4.10.1-SNAPSHOT" && git push
 https://github.com/checkstyle/sonar-checkstyle/wiki/How-to-test-released-binary
 
 1.1) push all to remote and wait for CI to be green.
+Version update require update in pom.xml .
+Do not forget update README.md with new version in table.
 
 1.2) Recheck that there are no Bugs and Vulnerabilities at [[https://sonarcloud.io/dashboard?id=com.github.checkstyle%3Acheckstyle-sonar-plugin-parent]] , It mandatory gate level to pass plugin to Sonar Update Center.
 
