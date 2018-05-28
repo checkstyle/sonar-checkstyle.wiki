@@ -1,7 +1,8 @@
 0) Update version in case main project released bug fixes only
 ```
 mvn versions:set -DnewVersion=4.10.1-SNAPSHOT && mvn versions:commit
-git add pom.xml && git commit -m "config: update to 4.10.1-SNAPSHOT" && git push
+git add pom.xml checkstyle-all/pom.xml checkstyle-sonar-plugin/pom.xml
+git commit -m "config: update to 4.10.1-SNAPSHOT" && git push
 ```
 
 1) Test it first !
@@ -41,6 +42,14 @@ https://github.com/checkstyle/sonar-checkstyle/releases
 
 5.1) close milestone, one new is required. 
 https://github.com/checkstyle/sonar-checkstyle/milestones
+
+5.2)
+Restore version to major in case there was bug fix release
+```
+mvn versions:set -DnewVersion=4.11-SNAPSHOT && mvn versions:commit
+git add pom.xml checkstyle-all/pom.xml checkstyle-sonar-plugin/pom.xml
+git commit -m "config: update to 4.11-SNAPSHOT" && git push
+```
 
 6) Announcements
 
