@@ -73,11 +73,10 @@ Provide the following information:
  -   The feedback period is open during 2 weeks, until Sunday January 15.
 
 At the end of the RFF, notify a SonarQube(SQ) member through the same google group thread that binary is ok to put to Sonar Software Update Center. 
-Sonar google group is: https://groups.google.com/forum/#!forum/sonarqube
-You can directly send an email to the group by using the following email: sonarqube@googlegroups.com
-ATTENTION: make a copy of "short description of the version" from github tag webpage, it will keep links to github issues.
+Sonar discussion group is: https://community.sonarsource.com
+Category: "Plugin Development"
 
-!!Example!!: https://groups.google.com/forum/#!topic/sonarqube/IsSscLHHcog
+!!Example!!: https://community.sonarsource.com/t/rff-checkstyle-plugin-4-11
 
 
 8.2) Make an notification in 2 weeks to make release post
