@@ -84,7 +84,7 @@ Category: "Plugin Development"
 8.3) after 2 weeks 
 Release to Sonar should be done through mail-list
 
-!!!Example!!! - https://groups.google.com/forum/#!topic/sonarqube/nhR4i3h8bpY
+!!!Example!!! - https://community.sonarsource.com/t/new-release-checkstyle-plugin-4-11/1175
 
 Format of post and more details - https://docs.sonarqube.org/display/DEV/Deploying+to+the+Marketplace
 
