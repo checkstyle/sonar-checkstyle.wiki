@@ -1,12 +1,12 @@
 1) create user on docker hub (become part of "checkstyle" organization)
 
-2) `docker login --username=<user username> --email=<user email address>`
-
-3) 
+2) 
 At folder sonar-checkstyle/checkstyle-sonar-plugin/config do 
 `docker build -t sonarqube-maven-git .`
 
-4) `docker commit sonarqube-maven-git checkstyle/sonarqube-maven-git`
+3) `docker tag sonarqube-maven-git:latest checkstyle/sonarqube-maven-git:X.X-community`
+
+4) `docker login --username=<user username> --email=<user email address>`
 
 5) `docker push checkstyle/sonarqube-maven-git`
 
