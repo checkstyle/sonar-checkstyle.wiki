@@ -1,7 +1,7 @@
 1) create user on docker hub (become part of "checkstyle" organization)
 
-2) 
-At folder sonar-checkstyle/checkstyle-sonar-plugin/config do 
+2) At folder sonar-checkstyle/checkstyle-sonar-plugin/config do
+
 `docker build -t sonarqube-maven-git .`
 
 3) `docker tag sonarqube-maven-git:latest checkstyle/sonarqube-maven-git:X.X-community`
