@@ -5,7 +5,7 @@
 `docker build -t sonarqube-maven-git .`
 
 launch it and make sure it works
-`docker run -d --name  sonarqube-maven-git -p 9000:9000 -p 9092:9092 sonarqube-m-g`
+`docker run -d --name sonarqube-m-g -p 9000:9000 -p 9092:9092 sonarqube-maven-git`
 
 3) `docker tag sonarqube-maven-git:latest checkstyle/sonarqube-maven-git:X.X-community`
 
