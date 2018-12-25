@@ -1,4 +1,4 @@
-0) Update version in case main project released bug fixes only
+0) Update version ONLY in case main project released BUG fixes (not a minor version bump)
 ```
 mvn versions:set -DnewVersion=4.10.1-SNAPSHOT && mvn versions:commit
 git add pom.xml checkstyle-all/pom.xml checkstyle-sonar-plugin/pom.xml
