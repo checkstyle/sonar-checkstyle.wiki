@@ -1,4 +1,4 @@
-0) Update version ONLY in case main project released BUG fixes (not a minor version bump)
+0) NOT ALWAYS REQUIRED: Update version ONLY in case main project released BUG fixes (not a minor version bump)
 ```
 mvn versions:set -DnewVersion=4.10.1-SNAPSHOT && mvn versions:commit
 git add pom.xml checkstyle-all/pom.xml checkstyle-sonar-plugin/pom.xml
@@ -44,7 +44,7 @@ https://github.com/checkstyle/sonar-checkstyle/releases
 https://github.com/checkstyle/sonar-checkstyle/milestones
 
 5.2)
-Restore version to major in case there was bug fix release
+NOT ALWAYS REQUIRED: Restore version to major in case there was bug fix release
 ```
 mvn versions:set -DnewVersion=4.11-SNAPSHOT && mvn versions:commit
 git add pom.xml checkstyle-all/pom.xml checkstyle-sonar-plugin/pom.xml
