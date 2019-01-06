@@ -9,7 +9,7 @@ launch it and make sure it works
 
 3) `docker tag sonarqube-maven-git:latest checkstyle/sonarqube-maven-git:X.X-community`
 
-4) `docker login --username=<user username> --email=<user email address>`
+4) `docker login --username=<user username>`
 
 5) `docker push checkstyle/sonarqube-maven-git`
 
