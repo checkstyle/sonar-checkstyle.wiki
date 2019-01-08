@@ -94,7 +94,6 @@ Format of post and more details - https://docs.sonarqube.org/display/DEV/Deployi
 NEW RELEASE - .......link......
 ```
 
-!!!Example!!!: https://groups.google.com/forum/#!topic/sonarqube/IsSscLHHcog
-
+!!!Example!!!: https://community.sonarsource.com/t/rff-checkstyle-plugin-4-11/788/2
 
 
