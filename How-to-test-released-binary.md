@@ -6,9 +6,9 @@ if already run sonar in docker:
 `docker start sonarqube`
 
 if no sonarqube container(USE THIS):
-Latest: `docker run -d --name sonarqube -p 9000:9000 -p 9092:9092 sonarqube`
+Run: `docker run -d --name sonarqube-6.7-community -p 9000:9000 -p 9092:9092 sonarqube:6.7-community`
+Latest (just in case): `docker run -d --name sonarqube -p 9000:9000 -p 9092:9092 sonarqube`
 
-Min dep: `docker run -d --name sonarqube-5.6.6 -p 9000:9000 -p 9092:9092 sonarqube:5.6.6`
 ```
 docker ps
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS                                            NAMES
