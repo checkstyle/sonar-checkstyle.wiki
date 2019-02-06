@@ -7,6 +7,10 @@
 launch it and make sure it works
 `docker run -d --name sonarqube-m-g -p 9000:9000 -p 9092:9092 sonarqube-maven-git`
 
+recheck that service is up - http://localhost:9000/about
+
+do commit of Dockerfile , and store commit SHA for tag creation (see next step)
+
 3) `docker tag sonarqube-maven-git:latest checkstyle/sonarqube-maven-git:X.X-community`
 
 4) `docker login --username=<user username>`
