@@ -11,7 +11,7 @@ recheck that service is up - http://localhost:9000/about
 
 do commit of Dockerfile , and store commit SHA for tag creation (see next step)
 
-3) `docker tag sonarqube-maven-git:latest checkstyle/sonarqube-maven-git:X.X-community`
+3) `docker tag sonarqube-maven-git:latest checkstyle/sonarqube-maven-git:X.X-community-<SHA>`
 
 4) `docker login --username=<user username>`
 
