@@ -79,10 +79,10 @@ Category: "Plugin Development"
 !!Example!!: https://community.sonarsource.com/t/rff-checkstyle-plugin-4-11
 
 
-8.2) Make an notification in 2 weeks to make release post
+8.2) Make an notification(calendar, google keep, ... ) in 2 weeks to make release post
 
-8.3) after 2 weeks 
-Release to Sonar should be done through mail-list
+8.3) after 2 weeks passed
+Release to Sonar should be done through community sonarqube forum
 
 !!!Example!!! - https://community.sonarsource.com/t/new-release-checkstyle-plugin-4-11/1175
 
