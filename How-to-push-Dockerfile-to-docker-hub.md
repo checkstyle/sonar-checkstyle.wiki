@@ -2,6 +2,8 @@
 
 2) At folder `sonar-checkstyle/checkstyle-sonar-plugin/config` do
 
+`docker rm sonarqube-m-g`
+
 `docker build -t sonarqube-maven-git .`
 
 launch it and make sure it works
