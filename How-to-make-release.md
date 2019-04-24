@@ -59,7 +59,6 @@ git commit -m "config: update to 4.11-SNAPSHOT" && git push
 
 - put news in twitter: https://twitter.com/checkstyle_java .
 
-- put news to https://plus.google.com/+CheckstyleJava 
 
 
 7.1) send Request For Feedback (RFF) to Sonarqube (SQ)
