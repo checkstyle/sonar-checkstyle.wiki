@@ -12,7 +12,7 @@ https://github.com/checkstyle/sonar-checkstyle/wiki/How-to-test-released-binary
 Checkstyle version update require update in root [pom.xml[(https://github.com/checkstyle/sonar-checkstyle/blob/master/pom.xml#L7) only. Close issue for checkstyle upgrade.
 Do not forget update [_README_](https://github.com/checkstyle/sonar-checkstyle/blob/master/README.md) file with new version in table.
 
-**1.2)** Recheck that there are no Bugs and Vulnerabilities at [[https://sonarcloud.io/dashboard?id=com.github.checkstyle%3Acheckstyle-sonar-plugin-parent]].
+**1.2)** Recheck that there are no Bugs and Vulnerabilities at [[https://sonarcloud.io/dashboard?id=checkstyle_sonar-checkstyle]].
 It is mandatory to pass the gate level for deploying to the Sonar Update Center.
 
 **2)** Generate release notes. 
