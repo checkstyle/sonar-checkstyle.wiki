@@ -49,8 +49,6 @@ git add pom.xml checkstyle-all/pom.xml checkstyle-sonar-plugin/pom.xml
 git commit -m "config: update to 4.11-SNAPSHOT" && git push
 ```
 
-**5.2)** update Versions in README
-Do not forget update [_README_](https://github.com/checkstyle/sonar-checkstyle/blob/master/README.md) file with new version in table.
 
 **6)** Announcements
 - Send email announcement to the Checkstyle https://groups.google.com/forum/#!forum/checkstyle-announce mailing list.
