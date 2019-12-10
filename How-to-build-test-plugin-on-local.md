@@ -8,7 +8,7 @@ if already run sonar in docker:
 if no sonarqube container(USE THIS):
 Run: `docker run -d --name sonarqube-7.7-community -p 9000:9000 -p 9092:9092 sonarqube:7.7-community`
 
-Latest (just in case): `docker run -d --name sonarqube-7.7-community -p 9000:9000 -p 9092:9092 sonarqube-7.7-community`
+Latest (just in case): `docker run -d --name sonarqube -p 9000:9000 -p 9092:9092 sonarqube`
 
 ```
 docker ps
