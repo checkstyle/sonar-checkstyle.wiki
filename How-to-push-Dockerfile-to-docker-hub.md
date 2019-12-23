@@ -3,12 +3,12 @@
 2) At folder `sonar-checkstyle/checkstyle-sonar-plugin/config` do
 
 ```
-docker rm sonarqube-maven-git
+docker rm sonarqube-X.X-community
 docker build -t sonarqube-maven-git .
 ```
 
 launch it and make sure it works
-`docker run -d --name sonarqube-m-g -p 9000:9000 -p 9092:9092 sonarqube-maven-git`
+`docker run -d --name sonarqube-X.X-community -p 9000:9000 -p 9092:9092 sonarqube-maven-git`
 
 recheck that service is up - http://localhost:9000/about
 
