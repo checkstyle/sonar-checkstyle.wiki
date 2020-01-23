@@ -23,7 +23,7 @@ git log --pretty=oneline --abbrev-commit $(git rev-list --tags --max-count=1)..H
 
 **2.2)** Update [_README_](https://github.com/checkstyle/sonar-checkstyle/blob/master/README.md) file for new version.
 
-**3)** Bump version.
+**3)** Bump version in `pom.xml` for non-snapshot usage.
 ```
 mvn release:prepare release:clean -B
 ```
