@@ -50,7 +50,7 @@ git commit -m "config: update to 4.11-SNAPSHOT" && git push
 ```
 
 
-**6)** Announcements
+**6)** Announcements *(optional, deprecated)*
 - Send email announcement to the Checkstyle https://groups.google.com/forum/#!forum/checkstyle-announce mailing list.
 - Submit SourceForge https://sourceforge.net/p/checkstyle/news/.
 - Put news in twitter: https://twitter.com/checkstyle_java .
