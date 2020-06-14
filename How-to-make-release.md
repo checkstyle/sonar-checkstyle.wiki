@@ -49,24 +49,18 @@ git add pom.xml checkstyle-all/pom.xml checkstyle-sonar-plugin/pom.xml
 git commit -m "config: update to 4.11-SNAPSHOT" && git push
 ```
 
-
-**6)** Announcements *(optional, deprecated)*
-- Send email announcement to the Checkstyle https://groups.google.com/forum/#!forum/checkstyle-announce mailing list.
-- Submit SourceForge https://sourceforge.net/p/checkstyle/news/.
-- Put news in twitter: https://twitter.com/checkstyle_java .
-
-**7.1)** Release PR to SonarQube
+**6.1)** Release PR to SonarQube
 Make a release PR to https://github.com/SonarSource/sonar-update-center-properties.
-_Example:_ https://github.com/SonarSource/sonar-update-center-properties/pull/15
+_Example:_ https://github.com/SonarSource/sonar-update-center-properties/pull/134
 
-**7.2)** Release post to SonarQube
+**6.2)** Release post to SonarQube
 Post a `[NEW RELEASE]` message to the SonarSource Community forum: https://community.sonarsource.com/c/plugins.
 It has to contain:
 - Short description
 - SonarQube compatibility
 - SonarCloud project dashboard
 - Link to PR
-_Example:_ https://community.sonarsource.com/t/new-release-sonar-checkstyle-4-20/9744
+_Example:_ https://community.sonarsource.com/t/new-release-sonar-checkstyle-4-33/26371
 
 
 **Reference for SonarCloud release process:** https://docs.sonarqube.org/display/DEV/Deploying+to+the+Marketplace#DeployingtotheMarketplace-Announcingnewreleases
