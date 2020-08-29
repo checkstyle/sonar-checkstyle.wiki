@@ -3,7 +3,7 @@
 1) Launch Sonar in Docker
 
 if already run sonar in docker:
-`docker start sonarqube` (you can recheck it by `docker container ls`)
+`docker start sonarqube` (you can recheck it by `docker container ls -all`)
 
 if no sonarqube container(USE THIS):
 `docker pull sonarqube:7.9-community`
