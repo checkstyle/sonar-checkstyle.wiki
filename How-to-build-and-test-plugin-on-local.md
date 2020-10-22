@@ -28,7 +28,7 @@ It is better to have some violations from activated rules.
 
 `docker exec sonarqube-7.9-community rm /opt/sonarqube/extensions/plugins/$(docker exec sonarqube-7.9-community ls /opt/sonarqube/extensions/plugins/ | grep checkstyle)`
 
-`docker cp $(find . -name *SNAPSHOT.jar) sonarqube-7.9-community:/opt/sonarqube/extensions/plugins`
+`docker cp $(find . -name checkstyle-sonar-plugin-*-SNAPSHOT.jar) sonarqube-7.9-community:/opt/sonarqube/extensions/plugins`
 
 
 3) restart docker
