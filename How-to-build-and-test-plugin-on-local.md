@@ -3,11 +3,11 @@
 1) Launch Sonar in Docker
 
 if already run sonar in docker:
-`docker start sonarqube-7.9-community` (you can recheck it by `docker container ls -all`)
+`docker start sonarqube-8.9.3-community` (you can recheck it by `docker container ls -all`)
 
 if no sonarqube container(USE THIS):
-`docker pull sonarqube:7.9-community`
-Run: `docker run -d --name sonarqube-7.9-community -p 9000:9000 -p 9092:9092 sonarqube:7.9-community`
+`docker pull sonarqube:8.9.3-community`
+Run: `docker run -d --name sonarqube-8.9.3-community -p 9000:9000 -p 9092:9092 sonarqube:8.9.3-community`
 
 ```
 docker ps
@@ -26,15 +26,15 @@ It is better to have some violations from activated rules.
 
 `mvn clean package`
 
-`docker exec sonarqube-7.9-community rm /opt/sonarqube/extensions/plugins/$(docker exec sonarqube-7.9-community ls /opt/sonarqube/extensions/plugins/ | grep checkstyle)`
+`docker exec sonarqube-8.9.3-community rm /opt/sonarqube/extensions/plugins/$(docker exec sonarqube-8.9.3-community ls /opt/sonarqube/extensions/plugins/ | grep checkstyle)`
 
-`docker cp $(find . -name checkstyle-sonar-plugin-*-SNAPSHOT.jar) sonarqube-7.9-community:/opt/sonarqube/extensions/plugins`
+`docker cp $(find . -name checkstyle-sonar-plugin-*-SNAPSHOT.jar) sonarqube-8.9.3-community:/opt/sonarqube/extensions/plugins`
 
 
 3) restart docker
 
 ```
-docker stop sonarqube-7.9-community && sleep 5 && docker start sonarqube-7.9-community
+docker stop sonarqube-8.9.3-community && sleep 5 && docker start sonarqube-8.9.3-community
 ```
 
 4) recheck New Rules at [http://localhost:9000/coding_rules#languages=java|repositories=checkstyle](http://localhost:9000/coding_rules#languages=java|repositories=checkstyle)
@@ -42,7 +42,7 @@ docker stop sonarqube-7.9-community && sleep 5 && docker start sonarqube-7.9-com
 ![sonar in docker](https://github.com/checkstyle/resources/raw/master/img/sonar-wiki/sonar-in-docker.PNG)
 Login: admin/admin
 
-In case problems, login by ssh: `docker exec -i -t sonarqube-7.9-community /bin/bash`
+In case problems, login by ssh: `docker exec -i -t sonarqube-8.9.3-community /bin/bash`
 
 4.1)
 Activate some Checkstyle rules (all of them are not active by default)
@@ -56,14 +56,14 @@ Activate some Checkstyle rules (all of them are not active by default)
 ---------------------
 
 useful command for repetitive executions:
-`mvn clean package && docker cp $(find . -name *SNAPSHOT.jar) sonarqube-7.9-community:/opt/sonarqube/extensions/plugins && docker stop sonarqube-7.9-community && sleep 5 && docker start sonarqube-7.9-community`
+`mvn clean package && docker cp $(find . -name *SNAPSHOT.jar) sonarqube-8.9.3-community:/opt/sonarqube/extensions/plugins && docker stop sonarqube-8.9.3-community && sleep 5 && docker start sonarqube-8.9.3-community`
 
 
 
 get logs from not running contianer:
 ```
-docker cp sonarqube-7.9-community:/opt/sonarqube/logs/sonar.log /tmp && less /tmp/sonar.log 
-docker cp sonarqube-7.9-community:/opt/sonarqube/logs/web.log /tmp && less /tmp/web.log
+docker cp sonarqube-8.9.3-community:/opt/sonarqube/logs/sonar.log /tmp && less /tmp/sonar.log 
+docker cp sonarqube-8.9.3-community:/opt/sonarqube/logs/web.log /tmp && less /tmp/web.log
 ```
 
 view docker log:
