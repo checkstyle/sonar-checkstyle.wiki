@@ -60,7 +60,7 @@ It has to contain:
 - SonarQube compatibility
 - SonarCloud project dashboard
 - Link to PR
-_Example:_ https://community.sonarsource.com/t/new-release-sonar-checkstyle-9-0-1/52405
+_Example:_ https://community.sonarsource.com/t/new-release-sonar-checkstyle-10-3-2/69754
 
 
 **Reference for SonarCloud release process:** https://docs.sonarqube.org/display/DEV/Deploying+to+the+Marketplace#DeployingtotheMarketplace-Announcingnewreleases
