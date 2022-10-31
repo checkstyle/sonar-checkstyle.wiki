@@ -49,18 +49,9 @@ git add pom.xml checkstyle-all/pom.xml checkstyle-sonar-plugin/pom.xml
 git commit -m "config: update to 4.11-SNAPSHOT" && git push
 ```
 
-**6.1)** Release PR to SonarQube
+**6)** Release PR to SonarQube
 Make a release PR to https://github.com/SonarSource/sonar-update-center-properties.
 _Example:_ https://github.com/SonarSource/sonar-update-center-properties/pull/249
-
-**6.2)** Release post to SonarQube
-Post a `[NEW RELEASE]` message to the SonarSource Community forum: https://community.sonarsource.com/c/plugins.
-It has to contain:
-- Short description
-- SonarQube compatibility
-- SonarCloud project dashboard
-- Link to PR
-_Example:_ https://community.sonarsource.com/t/new-release-sonar-checkstyle-10-3-2/69754
 
 
 **Reference for SonarCloud release process:** https://docs.sonarqube.org/display/DEV/Deploying+to+the+Marketplace#DeployingtotheMarketplace-Announcingnewreleases
