@@ -50,8 +50,8 @@ git commit -m "config: update to 4.11-SNAPSHOT" && git push
 ```
 
 **6)** Release PR to SonarQube
-Make a release PR to https://github.com/SonarSource/sonar-update-center-properties.
-_Example:_ https://github.com/SonarSource/sonar-update-center-properties/pull/249
+Make a release PR to https://github.com/SonarSource/sonar-update-center-properties, and reference the SonarCloud project in the comments: https://sonarcloud.io/project/overview?id=checkstyle_sonar-checkstyle
+_Example:_ https://github.com/SonarSource/sonar-update-center-properties/pull/370
 
 
 **Reference for SonarCloud release process:** https://docs.sonarqube.org/display/DEV/Deploying+to+the+Marketplace#DeployingtotheMarketplace-Announcingnewreleases
