@@ -1,2 +1,0 @@
-During creation of new profile ([http://localhost:9000/profiles](http://localhost:9000/profiles)) there is an option from Sonar
-![sonar import checkstyle config](https://github.com/checkstyle/resources/raw/master/img/sonar-wiki/sonar-import-checkstyle-config.png)
